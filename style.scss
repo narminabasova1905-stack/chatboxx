@@ -1,0 +1,64 @@
+#chat {
+    background-color: white;
+    position: fixed;
+    bottom: 50px;
+    right: 50px;
+    border: 2px solid red;
+    color:white;
+    width: 300px;
+
+    header {
+        background-color: violet;
+        padding:20px;
+        .nav-right{
+            cursor:pointer;
+        }
+    }
+
+    main {
+        height: 250px;
+overflow:scroll;
+        .message {
+            width: 51%;
+            margin: 10px;
+            border-radius: 5px;
+            padding:10px;
+            positioN:relative;
+            .time{
+                position:absolute;
+                bottom:-40px;
+                color:gray;
+                right:5px;
+            }
+
+            &.support {
+                float: left;
+                background-color: olive;
+
+            }
+
+            &.user {
+                float: right;
+                background-color:brown;
+            }
+
+        }
+
+    }
+}
+.open-chat{
+    background-color:navy;
+    width:70px;
+    height:70px;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:50%;
+    position:fixed;
+    right:80px;
+    bottom:80px;
+    font-size:28px;
+    cursor:pointer;
+    
+}
